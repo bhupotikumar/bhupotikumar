@@ -19,11 +19,13 @@ Passionate about building scalable applications, clean architectures, and except
 ### 👨‍💻 About Me
 <img src="./assets/divider.svg" width="100%" height="4" alt="gradient divider" />
 
-I'm **Bhupoti Kumar Roy**, a Backend-Focused Full-Stack Developer passionate about building scalable, secure, and maintainable web applications.
+I'm **Bhupoti Kumar Roy**, a Full-Stack Developer passionate about building scalable, secure, and maintainable web applications.
 
 I enjoy working across the entire development lifecycle, from designing backend architecture and RESTful APIs to building responsive and intuitive frontend experiences.
 
 My primary focus is backend engineering, where I prioritize clean architecture, data integrity, security, performance, and long-term maintainability.
+
+Now I'm exploring Next.js, PostgreSQL, Docker and other modern tools and technoligies.
 
 &nbsp;
 
